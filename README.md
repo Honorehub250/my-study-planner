@@ -1,17 +1,17 @@
-# study_planner
 
-A new Flutter project.
+#  Study Planner
 
-## Getting Started
+## Project Description
+ Study Planner is a Flutter application that helps students organize their study goals and manage their study time.
 
-This project is a starting point for a Flutter application.
+## Group Members
 
-A few resources to get you started if this is your first Flutter project:
+1. Honore Mugisha - 26939/2024
+2. Ngirikiringo Rusingiza - 27316/2024
+3. Mugabo Jean de Dieu - 26397/2024
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Course
+Mobile Application Development
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## University
+University of Lay Adventists of Kigali (UNILAK)
