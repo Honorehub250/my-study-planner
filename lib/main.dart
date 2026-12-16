@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 
 void main() {
@@ -43,10 +42,7 @@ class StudyPlannerScreen extends StatelessWidget {
           children: [
             const Text(
               'My Study Goals',
-              style: TextStyle(
-                fontSize: 24,
-                fontWeight: FontWeight.bold,
-              ),
+              style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
             ),
 
             const SizedBox(height: 15),
@@ -54,7 +50,6 @@ class StudyPlannerScreen extends StatelessWidget {
             // STATIC: First goal card
             const Card(
               child: ListTile(
-                leading: Icon(Icons.book, color: Colors.blue),
                 title: Text('Mathematics'),
                 subtitle: Text('3 study hours'),
               ),
@@ -63,7 +58,6 @@ class StudyPlannerScreen extends StatelessWidget {
             // STATIC: Second goal card
             const Card(
               child: ListTile(
-                leading: Icon(Icons.computer, color: Colors.green),
                 title: Text('Mobile App Development'),
                 subtitle: Text('4 study hours'),
               ),
@@ -72,7 +66,6 @@ class StudyPlannerScreen extends StatelessWidget {
             // STATIC: Third goal card
             const Card(
               child: ListTile(
-                leading: Icon(Icons.network_check, color: Colors.orange),
                 title: Text('Computer Networking'),
                 subtitle: Text('2 study hours'),
               ),
