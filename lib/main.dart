@@ -60,7 +60,7 @@ class _StudyPlannerScreenState extends State<StudyPlannerScreen> {
     });
   }
 
-  // LOGIC: Change the completion status
+  // LOGIC: Change goal completion status
   void toggleGoal(int index, bool value) {
     setState(() {
       goals[index]['done'] = value;
@@ -124,14 +124,11 @@ class _StudyPlannerScreenState extends State<StudyPlannerScreen> {
                       onChanged: (value) {
                         toggleGoal(index, value!);
                       },
-                      secondary: IconButton(
-                        icon: const Icon(
-                          Icons.delete,
-                          color: Colors.red,
-                        ),
+                      secondary: TextButton(
                         onPressed: () {
                           deleteGoal(index);
                         },
+                        child: const Text('Delete'),
                       ),
                     ),
                   );
